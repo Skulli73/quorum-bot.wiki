@@ -1,0 +1,1 @@
+The minutes channel is a record of all actions taken by the assembly.
