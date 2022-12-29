@@ -1,0 +1,1 @@
+Motions are the most important function of Quorum. A motion is essentially the 'opinion' of the assembly. To introduce a motion, use /motion to add a motion to the agenda, and then /move will move the motion.
